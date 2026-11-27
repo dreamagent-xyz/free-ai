@@ -6,7 +6,7 @@ A self-contained, production-ready **Flask-based AI API server** powered by Hugg
 
 ## 📦 Repository
 
-👉 https://github.com/vikrant-project/free-ai
+👉 https://github.com/dreamagent-xyz/free-ai
 
 ---
 
@@ -64,7 +64,7 @@ Dependencies (auto-installed by script):
 ### 1. Clone Repository
 
 ```bash id="run1"
-git clone ttps://github.com/vikrant-project/free-ai
+git clone ttps://github.com/dreamagent-xyz/free-ai
 cd free-ai
 ```
 
@@ -343,7 +343,7 @@ If you like this project:
 ## 👨‍💻 Author
 
 **Vikrant Project**
-GitHub: https://github.com/vikrant-project
+GitHub: https://github.com/dreamagent-xyz
 
 ---
 
